@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg: #09080d;
+  --card: #121019;
+  --purple: #ad80ff;
+  --muted: #898493;
+  --white: #f5f0ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  padding: 0 20px;
+}
+
+.container {
+  width: min(850px, 100%);
+  margin: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 27px 0;
+  border-bottom: 1px solid #ffffff0d;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.logo span,
+h1 span {
+  color: var(--purple);
+}
+
+.status {
+  color: #bda9dc;
+  background: #a879ff12;
+  border: 1px solid #a879ff30;
+  padding: 9px 13px;
+  border-radius: 30px;
+  font-size: 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 0 65px;
+  animation: show 1s ease;
+}
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 25px;
+  border-radius: 28px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(140deg, #a879ff, #241333);
+  border: 1px solid #b68bff70;
+  box-shadow: 0 0 55px #a879ff35;
+  font-size: 42px;
+  font-weight: 800;
+  transform: rotate(-4deg);
+}
+
+.eyebrow {
+  color: var(--purple);
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: clamp(48px, 9vw, 76px);
+  letter-spacing: -5px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 13px;
+}
+
+.section {
+  padding: 27px;
+  margin-bottom: 19px;
+  border: 1px solid #ffffff10;
+  border-radius: 19px;
+  background: #ffffff04;
+  backdrop-filter: blur(15px);
+  transition: 0.3s;
+  animation: show 0.8s ease;
+}
+
+.section:hover {
+  border-color: #ad80ff55;
+  transform: translateY(-3px);
+}
+
+.section-title {
+  color: var(--purple);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.about {
+  color: #c1bbc9;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.tags span {
+  color: #c8b3ed;
+  background: #a879ff10;
+  border: 1px solid #a879ff25;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 11px;
+}
+
+.socials {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.socials a {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  border: 1px solid #ffffff10;
+  background: #ffffff04;
+  border-radius: 13px;
+  transition: 0.3s;
+  font-size: 23px;
+}
+
+.socials a:hover {
+  transform: translateY(-5px);
+  border-color: var(--purple);
+  background: #a879ff15;
+}
+
+.socials small {
+  display: block;
+  font-size: 11px;
+  color: #a69dad;
+  margin-top: 9px;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#play {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 15px;
+  background: var(--purple);
+  color: #100a18;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#trackName {
+  font-size: 13px;
+}
+
+#trackStatus {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+#musicFile {
+  display: block;
+  margin-top: 20px;
+  color: var(--purple);
+  font-size: 11px;
+  max-width: 100%;
+}
+
+#progress {
+  width: 100%;
+  accent-color: var(--purple);
+  margin-top: 16px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.stats strong {
+  color: var(--purple);
+}
+
+footer {
+  padding: 38px 0 28px;
+  text-align: center;
+  color: #68616e;
+  font-size: 11px;
+  line-height: 2;
+}
+
+footer:first-letter {
+  color: var(--purple);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  top: -350px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #8039ff;
+  filter: blur(170px);
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes show {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 70px 0 50px;
+  }
+
+  .section {
+    padding: 21px;
+  }
+
+  .socials {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
